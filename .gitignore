@@ -1,0 +1,21 @@
+
+# Ignore common Python virtual environment directories
+venv/
+gpu/
+.gpu/
+env/
+.venv/
+.env/
+ENV/
+envs/
+venvs/
+.virtualenvs/
+# ignore virtualenv created in subfolders
+**/venv/
+**/env/
+**/.venv/
+data/
+.data/
+./tf_env
+/tf_env
+
